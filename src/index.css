@@ -1,0 +1,19 @@
+
+/* Apply box sizing to all elements */
+* {
+  box-sizing: border-box;
+}
+
+/* Global page styling */
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #121213;
+  color: white;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Remove default button font differences */
+button {
+  font-family: inherit;
+}

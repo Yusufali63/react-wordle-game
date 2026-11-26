@@ -1,0 +1,200 @@
+
+/* Main application layout */
+.app {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px 10px 35px;
+}
+
+/* Game heading */
+.header {
+  text-align: center;
+  border-bottom: 1px solid #3a3a3c;
+  width: 100%;
+  max-width: 500px;
+  margin-bottom: 20px;
+}
+
+.header h1 {
+  font-size: 34px;
+  letter-spacing: 5px;
+  margin: 5px 0;
+}
+
+.header p {
+  color: #a5a5a5;
+  font-size: 14px;
+  margin: 8px 0 15px;
+}
+
+/* Game board */
+.game-board {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  align-items: center;
+}
+
+/* Individual rows */
+.row {
+  display: flex;
+  gap: 5px;
+}
+
+/* Individual tiles */
+.tile {
+  width: 55px;
+  height: 55px;
+  border: 2px solid #3a3a3c;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 27px;
+  font-weight: bold;
+  text-transform: uppercase;
+  color: white;
+}
+
+/* Correct letter and position */
+.tile.correct,
+.key.correct {
+  background-color: #538d4e;
+  border-color: #538d4e;
+  color: white;
+}
+
+/* Correct letter, wrong position */
+.tile.present,
+.key.present {
+  background-color: #b59f3b;
+  border-color: #b59f3b;
+  color: white;
+}
+
+/* Letter not in the answer */
+.tile.absent,
+.key.absent {
+  background-color: #3a3a3c;
+  border-color: #3a3a3c;
+  color: white;
+}
+
+/* Message above the board */
+.message {
+  height: 30px;
+  margin-bottom: 10px;
+  font-weight: bold;
+  color: #ffffff;
+}
+
+/* Keyboard layout */
+.keyboard {
+  width: 100%;
+  max-width: 500px;
+  margin-top: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.keyboard-row {
+  display: flex;
+  justify-content: center;
+  gap: 5px;
+}
+
+/* Keyboard buttons */
+.key {
+  height: 55px;
+  min-width: 32px;
+  flex: 1;
+  max-width: 43px;
+  border: none;
+  border-radius: 5px;
+  background-color: #818384;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* Enter and Backspace buttons */
+.key.wide-key {
+  max-width: 75px;
+  font-size: 11px;
+}
+
+/* Button hover effect */
+.key:hover {
+  filter: brightness(1.2);
+}
+
+/* Game over modal background */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.75);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+/* Modal box */
+.modal {
+  background-color: #252526;
+  padding: 30px;
+  border-radius: 12px;
+  text-align: center;
+  width: 100%;
+  max-width: 350px;
+  box-shadow: 0 5px 25px rgba(0, 0, 0, 0.5);
+}
+
+.modal h2 {
+  margin-top: 0;
+}
+
+.modal p {
+  color: #dddddd;
+  line-height: 1.6;
+}
+
+/* Restart button */
+.restart-button {
+  background-color: #538d4e;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.restart-button:hover {
+  background-color: #477a43;
+}
+
+/* Responsive design for smaller screens */
+@media (max-width: 400px) {
+  .tile {
+    width: 47px;
+    height: 47px;
+    font-size: 23px;
+  }
+
+  .key {
+    height: 48px;
+    min-width: 25px;
+    font-size: 13px;
+  }
+
+  .key.wide-key {
+    font-size: 9px;
+  }
+}
